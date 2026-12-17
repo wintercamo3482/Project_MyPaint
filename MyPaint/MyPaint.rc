@@ -17,11 +17,11 @@
 #undef APSTUDIO_READONLY_SYMBOLS
 
 /////////////////////////////////////////////////////////////////////////////
-// 영어(미국) resources
+// 한국어 resources
 
-#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
-LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
-#pragma code_page(1252)
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_KOREAN
+#pragma code_page(65001)
 
 #ifdef APSTUDIO_INVOKED
 /////////////////////////////////////////////////////////////////////////////
@@ -51,10 +51,10 @@ BEGIN
     "#define _AFX_NO_TRACKER_RESOURCES\r\n"
     "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
     "\r\n"
-    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
-    "LANGUAGE 9, 1\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
     "#include ""res\\MyPaint.rc2""\r\n"
-    "#include ""afxres.rc""\r\n"
+    "#include ""l.kor\\afxres.rc""\r\n"
     "#endif\r\n"
     "\0"
 END
@@ -67,16 +67,40 @@ END
 // Dialog
 //
 
-IDD_MYPAINT_DIALOG DIALOGEX 0, 0, 480, 300
+120 ICON "res\\MyPaint.ico"
+IDD_MYPAINT_DIALOG DIALOGEX 0, 0, 700, 430
 STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
 EXSTYLE WS_EX_APPWINDOW
 CAPTION "MyPaint"
 FONT 9, "MS Shell Dlg", 0, 0, 0x1
 BEGIN
-    LTEXT           "TODO: Design the paint UI.",IDC_STATIC,13,263,456,8
-    DEFPUSHBUTTON   "OK",IDOK,364,278,50,14
-    PUSHBUTTON      "Cancel",IDCANCEL,418,278,50,14
-    PUSHBUTTON      "Pencil",IDC_BUTTON_PENCIL,3,3,50,14
+END
+
+122 DIALOGEX 0, 0, 225, 103
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "굵기와 불투명도"
+FONT 9, "Malgun Gothic", 400, 0, 129
+BEGIN
+    LTEXT "굵기", -1, 9, 10, 36, 12
+    CONTROL "", 1221, "msctls_trackbar32", WS_TABSTOP | 0x10, 48, 8, 126, 20
+    RTEXT "", 1223, 176, 10, 39, 12
+    LTEXT "불투명도", -1, 9, 40, 38, 12
+    CONTROL "", 1222, "msctls_trackbar32", WS_TABSTOP | 0x10, 48, 38, 126, 20
+    RTEXT "", 1224, 176, 40, 39, 12
+    DEFPUSHBUTTON "확인", IDOK, 112, 78, 50, 15
+    PUSHBUTTON "취소", IDCANCEL, 165, 78, 50, 15
+END
+
+121 DIALOGEX 0, 0, 234, 89
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 9, "Segoe UI", 400, 0, 1
+BEGIN
+    LTEXT "", 1211, 10, 10, 68, 13
+    EDITTEXT 1212, 80, 8, 144, 16, ES_AUTOHSCROLL
+    LTEXT "", 1213, 10, 34, 68, 13
+    EDITTEXT 1214, 80, 32, 144, 16, ES_AUTOHSCROLL
+    DEFPUSHBUTTON "확인", IDOK, 117, 64, 50, 15
+    PUSHBUTTON "취소", IDCANCEL, 174, 64, 50, 15
 END
 
 
@@ -100,7 +124,7 @@ VS_VERSION_INFO VERSIONINFO
 BEGIN
     BLOCK "StringFileInfo"
     BEGIN
-        BLOCK "040904B0"
+        BLOCK "041204B0"
         BEGIN
             VALUE "FileDescription", "MyPaint"
             VALUE "FileVersion", "1.0.0.1"
@@ -112,7 +136,7 @@ BEGIN
     END
     BLOCK "VarFileInfo"
     BEGIN
-        VALUE "Translation", 0x409, 1200
+        VALUE "Translation", 0x412, 1200
     END
 END
 
@@ -142,7 +166,7 @@ BEGIN
     0
 END
 
-#endif    // 영어(미국) resources
+#endif    // 한국어 resources
 /////////////////////////////////////////////////////////////////////////////
 
 
@@ -157,10 +181,10 @@ END
 #define _AFX_NO_TRACKER_RESOURCES
 #define _AFX_NO_PROPERTY_RESOURCES
 
-#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
-LANGUAGE 9, 1
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
 #include "res\MyPaint.rc2"
-#include "afxres.rc"
+#include "l.kor\afxres.rc"
 #endif
 
 /////////////////////////////////////////////////////////////////////////////

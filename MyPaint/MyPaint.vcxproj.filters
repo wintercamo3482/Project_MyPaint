@@ -1,6 +1,20 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
+    <ClCompile Include="PaintCanvas.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintStatus.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintRibbon.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintClipboard.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintCommands.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintExtraCommands.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintIO.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintModel.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintOutput.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintPanel.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintPreferences.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintPresets.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintProject.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="PaintShell.cpp"><Filter>Application</Filter></ClCompile>
     <ClCompile Include="pch.cpp">
       <Filter>Framework</Filter>
     </ClCompile>
@@ -12,6 +26,19 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="PaintCanvas.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintFrameBuffer.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintStatus.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintClipboard.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintIO.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintModel.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintOutput.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintPanel.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintPreferences.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintPresets.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintProject.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintShell.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="PaintUI.h"><Filter>Application</Filter></ClInclude>
     <ClInclude Include="framework.h">
       <Filter>Framework</Filter>
     </ClInclude>
@@ -46,6 +73,8 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <Image Include="res\MyPaint.ico"><Filter>Resources</Filter></Image>
+    <None Include="res\MyPaint.manifest"><Filter>Resources</Filter></None>
     <None Include="res\MyPaint.rc2">
       <Filter>Resources</Filter>
     </None>

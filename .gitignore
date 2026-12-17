@@ -20,3 +20,10 @@ dist/
 *.pdb
 *.ilk
 *.recipe
+
+# Local verification and build intermediates
+/.work/
+/work/
+/obj/
+/Submission/
+__pycache__/

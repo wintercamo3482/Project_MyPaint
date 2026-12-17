@@ -24,9 +24,15 @@ BOOL CMyPaintApp::InitInstance()
 
     CWinApp::InitInstance();
 
-    CMyPaintDlg dlg;
-    m_pMainWnd = &dlg;
-    dlg.DoModal();
+    HRESULT apartment = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
+    if (FAILED(apartment)) return FALSE;
+    {
+        CMyPaintDlg dlg;
+        m_pMainWnd = &dlg;
+        dlg.DoModal();
+        m_pMainWnd = nullptr;
+    }
+    CoUninitialize();
 
     return FALSE;
 }
